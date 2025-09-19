@@ -1,0 +1,8 @@
+Proprietary License - All Rights Reserved
+
+This package is the proprietary property of Entry Point Communications, LLC.
+Permission is hereby granted to use, copy, modify, and distribute this
+package for the sole purpose of integrating it with Entry Point Communications, LLC's
+products and services. Any other use, reproduction, modification, or
+distribution of this package is strictly prohibited without the prior written
+consent of Entry Point Communications, LLC.
